@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Birthday Universe 💖</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(135deg,#ffe2ef,#eee5ff,#fff0d9);color:#68435e;font-family:Georgia,serif;text-align:center}
+main{max-width:850px;margin:35px auto;padding:20px}.tag{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:#a65d88}
+h1{font-size:clamp(38px,8vw,66px);color:#d94f91;margin:18px 0}.sub{font:15px Arial;color:#815b79}
+.card{background:#ffffffdf;border:1px solid white;border-radius:28px;padding:28px;margin:25px auto;box-shadow:0 18px 55px #a85c8b25}
+.cake{font-size:75px;animation:bob 2s infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+button{border:0;border-radius:30px;padding:14px 22px;background:linear-gradient(110deg,#ff6fae,#a987ff);color:white;font-weight:bold;cursor:pointer}
+#letter{display:none;text-align:left;white-space:pre-line;font:15px/1.85 Arial; margin-top:25px}
+#letter h2{text-align:center;color:#d94f91;font: bold 25px Georgia}
+#secret{display:none;background:#fff0f7;border-radius:18px;padding:18px;text-align:center;margin-top:20px}
+footer{font:12px Arial;color:#9a7692}.heart{position:fixed;bottom:-30px;animation:rise 5s linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+
+.memories h2{font-size:26px}.bestie-photo{display:block;width:min(100%,420px);max-height:560px;object-fit:cover;border-radius:22px;margin:20px auto;box-shadow:0 10px 30px #a85c8b25}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+.video-item{background:#fff7fb;border-radius:18px;padding:12px}
+.video-item video{width:100%;max-height:420px;border-radius:13px;background:#2b2030}
+.video-item p{font:14px Arial;color:#a65d88;margin:10px 0 2px}
+</style></head><body><main>
+<div class="tag">a tiny website, made with a whole lot of love</div>
+<h1>Happiest Birthday,<br>Bestieee! 💖</h1><p class="sub">Your own little corner of the universe today ✨</p>
+<section class="card"><div class="cake">🎂</div><h2>Someone very special has a birthday!</h2>
+<p class="sub">I made you a little something. Ready?</p>
+<button id="openBtn" onclick="openLetter()">Open your surprise 💌</button>
+<article id="letter"><h2>To the best person in my lifeee 🥹💗</h2>
+Happiesttt Birthday to the best person in my lifeee 🎂🥳💖 You are my crime partner, my happiness, my peace, and literally my everything. I don’t even know how to explain how special you are to me, but just know that my life would be so boring and incomplete without you in it 😭🫶🏻 .
+
+May Allah bless you with all the happiness in this world. May he fulfill every single wish of your heart, every silent prayer, and every dream you have ever seen. Thank you for being in my life and for standing with me in everything, at every time, in every situation. When I am happy, you are there. When I am sad, you are there. When I am overthinking and going crazy, you are the one who calms me down 🥹🤲🏻✨ .
+
+Honestly, there is no one like you and there never will be. You are one in a million, a limited edition piece made specially for me. We have been together for such a long time now, and our bond is not just a best friend bond, it is a proper sisters bond. People come and go in life, but you have always stayed, and I pray you always stay like this with me forever 👭💞.
+
+You talk more and I listen more. You keep talking non-stop and I keep listening to every single thing you say, even your most useless and funny stories. And honestly, I love listening to you, your voice, your laughter, and your random talks make my day better 🎧🤣💕. May Allah always keep you exactly like this, cute, funny, a little crazy, and always mine.
+
+May your life be full of laughter, success, peace, good health, and endless blessings. May you never cry because of sadness, and if tears ever come to your eyes, may they only be tears of happiness 🌸🤍. I pray you get so much success and so much money in life that you give me treats every single week 😅.
+
+Thank you for understanding me without me saying anything. Thank you for never judging me. Thank you for being my secret keeper, my advisor, my therapist, and my partner in every plan, whether the plan is good or totally stupid 😭🫂❤️ .
+
+Once again, Happiest Birthday my love, my sister, my bestie, my everything 🎉🎈🎁 I love you so, so much that words can never explain it. Enjoy your day 🩷. Stay happy, stay blessed, and stay mine foreverrr 💖♾️
+<p style="text-align:center;color:#d94f91;font-weight:bold">Forever your crime partner & listening service 💗</p>
+<div style="text-align:center"><button onclick="showSecret()">Psst… one more secret 🤫</button></div>
+<div id="secret">✨ Friendship.exe status: RUNNING FOREVER<br>Errors: 0 · Memories: ∞ · Bestie: ONE OF ONE<br><b>Warning:</b> Unlimited hugs and weekly treats are now mandatory. 😂💞</div>
+</article></section>
+<section class="card memories">
+<h2 style="color:#d94f91">Our little memory lane 📸💗</h2>
+<p class="sub">Some moments are too special to stay only in the camera roll.</p>
+<img class="bestie-photo" src="memories/bestie-photo.webp" alt="A sweet bestie memory">
+<div class="video-grid">
+  <div class="video-item"><video controls playsinline preload="metadata"><source src="memories/memory-1.mp4" type="video/mp4">Your browser does not support video.</video><p>Memory #1 💞</p></div>
+  <div class="video-item"><video controls playsinline preload="metadata"><source src="memories/memory-2.mp4" type="video/mp4">Your browser does not support video.</video><p>Memory #2 🥹</p></div>
+  <div class="video-item"><video controls playsinline preload="metadata"><source src="memories/memory-3.mp4" type="video/mp4">Your browser does not support video.</video><p>Memory #3 ✨</p></div>
+</div>
+<p class="sub">More memories to make, more laughs to share, forever us. ♾️</p>
+</section>
+<footer>Handmade with 💗, a little HTML, and a lot of friendship.</footer></main>
+<script>
+function openLetter(){document.getElementById('letter').style.display='block';document.getElementById('openBtn').style.display='none';for(let i=0;i<35;i++)setTimeout(()=>{let e=document.createElement('span');e.className='heart';e.textContent=['💖','💕','✨','🌸','💗'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(16+Math.random()*22)+'px';document.body.appendChild(e);setTimeout(()=>e.remove(),5000)},i*70)}
+function showSecret(){document.getElementById('secret').style.display='block'}
+</script></body></html>
